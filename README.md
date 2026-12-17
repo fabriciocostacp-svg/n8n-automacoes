@@ -1,4 +1,4 @@
-# ⚙️ Automações com n8n — FL Conecta Digital
+# Automações com n8n — FL Conecta Digital
 
 Automações prontas para **pequenos negócios** economizarem tempo e não perderem clientes.
 Criadas com [n8n](https://n8n.io), rodando em servidor próprio (VPS).
@@ -7,7 +7,7 @@ Criadas com [n8n](https://n8n.io), rodando em servidor próprio (VPS).
 
 ---
 
-## 📥 Captura de leads do site → Planilha + aviso no WhatsApp
+## Captura de leads do site → planilha + aviso no WhatsApp
 
 **O problema:** o cliente preenche o formulário do site, mas o contato fica perdido no e-mail ou ninguém responde a tempo.
 
@@ -31,11 +31,11 @@ flowchart LR
 
 **Resultado para o negócio:** nenhum contato se perde, a resposta ao cliente fica muito mais rápida e todos os leads ficam organizados numa planilha.
 
-📄 Arquivo: [`workflows/captura-leads-whatsapp.json`](workflows/captura-leads-whatsapp.json)
+Arquivo: [`workflows/captura-leads-whatsapp.json`](workflows/captura-leads-whatsapp.json)
 
 ---
 
-## 🚀 Como usar
+## Como usar
 
 ### 1. Importar o fluxo
 No n8n, clique em **Workflows → Import from File** e escolha o arquivo `.json`.
@@ -55,7 +55,7 @@ O aviso usa uma API de WhatsApp compatível com a [Evolution API](https://doc.ev
 | `WHATSAPP_API_KEY` | *(sua chave)* | Chave de acesso da API |
 | `WHATSAPP_DONO` | `5519999999999` | Número que recebe o aviso |
 
-> 🔒 Nunca coloque chaves direto no fluxo. Use variáveis de ambiente ou credenciais do n8n.
+> Nunca coloque chaves direto no fluxo. Use variáveis de ambiente ou credenciais do n8n.
 
 ### 4. Ligar no site
 Ative o fluxo e envie os dados do formulário para a URL do webhook:
@@ -78,16 +78,17 @@ curl -X POST https://SEU-N8N/webhook/novo-lead \
 
 ---
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 `n8n` · `Webhooks` · `Google Sheets API` · `WhatsApp API` · `JavaScript` · `VPS`
 
 ---
 
-## 💼 Precisa de uma automação para o seu negócio?
+## Precisa de uma automação para o seu negócio?
 
 Faço automações sob medida: atendimento no WhatsApp, agendamentos, cadastro de clientes, avisos automáticos e integrações entre sistemas.
 
-- 🌐 [FL Conecta Digital](https://flconectadigital.com.br)
-- 💼 [LinkedIn](https://www.linkedin.com/in/fabricio-costa-b71b293a9)
-- 🐙 [GitHub](https://github.com/fabriciocostacp-svg)
+## Autor
+
+**Fabricio Costa** — [FL Conecta Digital](https://flconectadigital.com.br)
+[LinkedIn](https://www.linkedin.com/in/fabricio-costa-b71b293a9) · [GitHub](https://github.com/fabriciocostacp-svg)
